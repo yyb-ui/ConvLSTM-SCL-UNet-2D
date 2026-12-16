@@ -1,0 +1,19 @@
+运行情况说明（如实记录）
+
+1. 运行环境
+- GPU: NVIDIA GeForce RTX 4060 Laptop GPU（8GB 显存），CUDA 12.6，torch 2.14.1+cu126，Windows 11
+- 全部实验按 README 纪律顺序 A0b → A1 → A2 → A3k5 串行训练，未改 seed / 数据划分 / 损失 / 训练超参（epochs=80 默认值）。
+
+2. 已知问题与修复（重要）
+- 课程源码 bug：scl_model.py 中 concat 模式的 fuse 融合层为 forward 时惰性创建
+  （__init__ 里 self.fuse = None）。eval_scl.py 重新构建模型后直接 load_state_dict
+  会因 fuse 权重"unexpected keys"报错。
+- 修复方式：eval_scl.py 加载权重前对 concat 模式先做一次 dummy 前向把 fuse 实例化，
+  再加载权重。该修复不改变任何评估口径与指标计算，仅使权重能正常加载。
+  副作用说明：由于 fuse 层在优化器创建之后才注册，A1 训练时 fuse 层实际未被优化器
+  更新（保持随机初始化，仅靠梯度回传让编码器适应它）——这是源码固有行为，
+  所有组用同一份代码，对比口径一致。
+
+3. 中断记录
+- 曾在本机 CPU 上试跑（15 epochs 方案，A0b 跑到 3/15），确认 GPU 可用后已停止并
+  删除 outputs 重跑，无残留结果。运行全日志见 run_log_gpu.txt。
