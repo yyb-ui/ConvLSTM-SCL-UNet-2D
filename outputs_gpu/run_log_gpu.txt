@@ -1,0 +1,489 @@
+=== ENV ===
+torch 2.14.1+cu126
+cuda_available True
+cuda_version 12.6
+gpu NVIDIA GeForce RTX 4060 Laptop GPU
+vram_GB 8.0
+platform Windows-11-10.0.26300-SP0
+=== TRAIN A0b start Wed Dec  2 12:51:23     2026 ===
+[A0b] mode=single k=1 device=cuda amp=True
+train samples=2296  val cases=12
+params=2.11M
+C:\Users\86189\WorkBuddy\2026-12-02-09-04-14\scl_unet\pbl2_scl_unet_2d\src\train_scl.py:181: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  ep_loss += float(loss) * len(x)
+epoch 1/80  loss=1.8251  val mean15=22.18 mean7=47.39  lr=3.33e-04  51s
+  ** new best mean15=22.18
+epoch 2/80  loss=0.9421  val mean15=40.29 mean7=62.06  lr=6.67e-04  51s
+  ** new best mean15=40.29
+epoch 3/80  loss=0.7426  val mean15=47.66 mean7=68.10  lr=1.00e-03  53s
+  ** new best mean15=47.66
+epoch 4/80  loss=0.6103  val mean15=55.78 mean7=74.47  lr=1.00e-03  50s
+  ** new best mean15=55.78
+epoch 5/80  loss=0.4840  val mean15=59.89 mean7=75.23  lr=9.98e-04  49s
+  ** new best mean15=59.89
+epoch 6/80  loss=0.3967  val mean15=63.53 mean7=75.75  lr=9.96e-04  49s
+  ** new best mean15=63.53
+epoch 7/80  loss=0.3185  val mean15=64.69 mean7=77.09  lr=9.93e-04  49s
+  ** new best mean15=64.69
+epoch 8/80  loss=0.2574  val mean15=64.46 mean7=76.67  lr=9.90e-04  49s
+epoch 9/80  loss=0.2206  val mean15=62.41 mean7=75.92  lr=9.85e-04  50s
+epoch 10/80  loss=0.1897  val mean15=66.48 mean7=79.24  lr=9.80e-04  50s
+  ** new best mean15=66.48
+epoch 11/80  loss=0.1742  val mean15=65.53 mean7=80.19  lr=9.74e-04  50s
+epoch 12/80  loss=0.1534  val mean15=68.79 mean7=80.85  lr=9.67e-04  50s
+  ** new best mean15=68.79
+epoch 13/80  loss=0.1443  val mean15=66.87 mean7=80.63  lr=9.59e-04  49s
+epoch 14/80  loss=0.1319  val mean15=66.53 mean7=80.81  lr=9.51e-04  40s
+epoch 15/80  loss=0.1285  val mean15=64.95 mean7=79.03  lr=9.42e-04  40s
+epoch 16/80  loss=0.1194  val mean15=67.92 mean7=82.04  lr=9.32e-04  40s
+epoch 17/80  loss=0.1134  val mean15=66.68 mean7=78.17  lr=9.21e-04  40s
+epoch 18/80  loss=0.1108  val mean15=67.14 mean7=80.04  lr=9.10e-04  40s
+epoch 19/80  loss=0.1093  val mean15=66.79 mean7=79.48  lr=8.98e-04  40s
+epoch 20/80  loss=0.0992  val mean15=69.35 mean7=81.72  lr=8.86e-04  40s
+  ** new best mean15=69.35
+epoch 21/80  loss=0.0999  val mean15=65.19 mean7=78.54  lr=8.72e-04  40s
+epoch 22/80  loss=0.1012  val mean15=67.67 mean7=80.16  lr=8.59e-04  40s
+epoch 23/80  loss=0.0908  val mean15=68.18 mean7=79.08  lr=8.44e-04  40s
+epoch 24/80  loss=0.0875  val mean15=68.30 mean7=79.99  lr=8.29e-04  39s
+epoch 25/80  loss=0.0900  val mean15=67.48 mean7=79.98  lr=8.14e-04  39s
+epoch 26/80  loss=0.0833  val mean15=68.67 mean7=80.06  lr=7.98e-04  39s
+epoch 27/80  loss=0.0843  val mean15=67.02 mean7=78.89  lr=7.81e-04  39s
+epoch 28/80  loss=0.0806  val mean15=65.25 mean7=80.17  lr=7.64e-04  40s
+epoch 29/80  loss=0.0852  val mean15=67.15 mean7=80.10  lr=7.47e-04  40s
+epoch 30/80  loss=0.0802  val mean15=66.23 mean7=79.88  lr=7.29e-04  40s
+epoch 31/80  loss=0.0733  val mean15=67.65 mean7=79.69  lr=7.11e-04  40s
+epoch 32/80  loss=0.0709  val mean15=66.35 mean7=80.14  lr=6.92e-04  40s
+epoch 33/80  loss=0.0691  val mean15=66.61 mean7=80.46  lr=6.73e-04  39s
+epoch 34/80  loss=0.0657  val mean15=65.67 mean7=79.18  lr=6.54e-04  40s
+epoch 35/80  loss=0.0634  val mean15=66.66 mean7=79.64  lr=6.35e-04  40s
+epoch 36/80  loss=0.0636  val mean15=66.86 mean7=80.26  lr=6.15e-04  40s
+epoch 37/80  loss=0.0627  val mean15=67.82 mean7=80.22  lr=5.95e-04  40s
+epoch 38/80  loss=0.0599  val mean15=69.16 mean7=81.09  lr=5.76e-04  40s
+epoch 39/80  loss=0.0589  val mean15=66.40 mean7=79.88  lr=5.55e-04  39s
+epoch 40/80  loss=0.0567  val mean15=67.54 mean7=80.76  lr=5.35e-04  40s
+epoch 41/80  loss=0.0558  val mean15=66.84 mean7=79.04  lr=5.15e-04  40s
+epoch 42/80  loss=0.0545  val mean15=67.13 mean7=79.92  lr=4.95e-04  40s
+epoch 43/80  loss=0.0534  val mean15=67.33 mean7=80.52  lr=4.75e-04  40s
+epoch 44/80  loss=0.0503  val mean15=68.31 mean7=81.40  lr=4.55e-04  40s
+epoch 45/80  loss=0.0503  val mean15=66.83 mean7=80.56  lr=4.35e-04  40s
+epoch 46/80  loss=0.0477  val mean15=67.23 mean7=81.07  lr=4.15e-04  40s
+epoch 47/80  loss=0.0468  val mean15=67.76 mean7=80.62  lr=3.95e-04  40s
+epoch 48/80  loss=0.0455  val mean15=69.03 mean7=81.41  lr=3.75e-04  40s
+epoch 49/80  loss=0.0447  val mean15=68.65 mean7=81.67  lr=3.56e-04  40s
+epoch 50/80  loss=0.0421  val mean15=67.37 mean7=80.20  lr=3.37e-04  40s
+epoch 51/80  loss=0.0412  val mean15=67.68 mean7=80.24  lr=3.18e-04  40s
+epoch 52/80  loss=0.0410  val mean15=67.07 mean7=81.00  lr=2.99e-04  39s
+epoch 53/80  loss=0.0401  val mean15=67.19 mean7=79.99  lr=2.81e-04  40s
+epoch 54/80  loss=0.0383  val mean15=67.92 mean7=80.79  lr=2.63e-04  40s
+epoch 55/80  loss=0.0374  val mean15=67.04 mean7=80.45  lr=2.46e-04  43s
+epoch 56/80  loss=0.0361  val mean15=67.97 mean7=80.23  lr=2.29e-04  49s
+epoch 57/80  loss=0.0339  val mean15=67.26 mean7=80.47  lr=2.12e-04  49s
+epoch 58/80  loss=0.0326  val mean15=68.21 mean7=80.41  lr=1.96e-04  49s
+epoch 59/80  loss=0.0314  val mean15=67.92 mean7=80.27  lr=1.81e-04  49s
+epoch 60/80  loss=0.0311  val mean15=67.15 mean7=79.80  lr=1.66e-04  50s
+epoch 61/80  loss=0.0298  val mean15=67.04 mean7=80.05  lr=1.51e-04  50s
+epoch 62/80  loss=0.0290  val mean15=66.81 mean7=80.14  lr=1.38e-04  50s
+epoch 63/80  loss=0.0275  val mean15=67.56 mean7=80.31  lr=1.24e-04  50s
+epoch 64/80  loss=0.0263  val mean15=67.03 mean7=80.15  lr=1.12e-04  50s
+epoch 65/80  loss=0.0261  val mean15=66.84 mean7=79.90  lr=9.99e-05  50s
+epoch 66/80  loss=0.0255  val mean15=67.32 mean7=80.14  lr=8.86e-05  50s
+epoch 67/80  loss=0.0245  val mean15=66.91 mean7=80.08  lr=7.80e-05  50s
+epoch 68/80  loss=0.0236  val mean15=66.76 mean7=79.94  lr=6.82e-05  50s
+epoch 69/80  loss=0.0231  val mean15=66.63 mean7=79.86  lr=5.91e-05  50s
+epoch 70/80  loss=0.0226  val mean15=66.57 mean7=79.87  lr=5.07e-05  50s
+epoch 71/80  loss=0.0224  val mean15=66.63 mean7=79.81  lr=4.30e-05  50s
+epoch 72/80  loss=0.0218  val mean15=66.64 mean7=79.82  lr=3.62e-05  50s
+epoch 73/80  loss=0.0216  val mean15=66.61 mean7=79.75  lr=3.01e-05  50s
+epoch 74/80  loss=0.0212  val mean15=66.56 mean7=79.74  lr=2.48e-05  41s
+epoch 75/80  loss=0.0208  val mean15=66.43 mean7=79.68  lr=2.03e-05  40s
+epoch 76/80  loss=0.0204  val mean15=66.40 mean7=79.69  lr=1.66e-05  40s
+epoch 77/80  loss=0.0204  val mean15=66.38 mean7=79.61  lr=1.37e-05  40s
+epoch 78/80  loss=0.0200  val mean15=66.35 mean7=79.64  lr=1.17e-05  40s
+epoch 79/80  loss=0.0198  val mean15=66.37 mean7=79.64  lr=1.04e-05  40s
+epoch 80/80  loss=0.0198  val mean15=66.36 mean7=79.63  lr=1.00e-05  40s
+[A0b] done. best val mean15=69.35, train time=0.97 h
+=== TRAIN A0b rc=0 end Wed Dec  2 13:49:52     2026 ===
+=== TRAIN A1 start Wed Dec  2 13:49:52     2026 ===
+[A1] mode=concat k=3 device=cuda amp=True
+train samples=2296  val cases=12
+params=2.11M
+C:\Users\86189\WorkBuddy\2026-12-02-09-04-14\scl_unet\pbl2_scl_unet_2d\src\train_scl.py:181: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  ep_loss += float(loss) * len(x)
+epoch 1/80  loss=1.9041  val mean15=15.20 mean7=32.45  lr=3.33e-04  54s
+  ** new best mean15=15.20
+epoch 2/80  loss=1.0901  val mean15=34.29 mean7=61.82  lr=6.67e-04  54s
+  ** new best mean15=34.29
+epoch 3/80  loss=0.7851  val mean15=50.87 mean7=70.02  lr=1.00e-03  55s
+  ** new best mean15=50.87
+epoch 4/80  loss=0.5728  val mean15=53.35 mean7=71.00  lr=1.00e-03  54s
+  ** new best mean15=53.35
+epoch 5/80  loss=0.4229  val mean15=56.07 mean7=73.38  lr=9.98e-04  54s
+  ** new best mean15=56.07
+epoch 6/80  loss=0.3205  val mean15=61.44 mean7=77.58  lr=9.96e-04  54s
+  ** new best mean15=61.44
+epoch 7/80  loss=0.2606  val mean15=62.88 mean7=77.27  lr=9.93e-04  54s
+  ** new best mean15=62.88
+epoch 8/80  loss=0.2232  val mean15=67.11 mean7=79.25  lr=9.90e-04  54s
+  ** new best mean15=67.11
+epoch 9/80  loss=0.1896  val mean15=66.92 mean7=80.79  lr=9.85e-04  54s
+epoch 10/80  loss=0.1551  val mean15=68.10 mean7=80.94  lr=9.80e-04  54s
+  ** new best mean15=68.10
+epoch 11/80  loss=0.1366  val mean15=69.64 mean7=80.67  lr=9.74e-04  54s
+  ** new best mean15=69.64
+epoch 12/80  loss=0.1322  val mean15=70.68 mean7=80.37  lr=9.67e-04  54s
+  ** new best mean15=70.68
+epoch 13/80  loss=0.1236  val mean15=70.32 mean7=81.40  lr=9.59e-04  54s
+epoch 14/80  loss=0.1168  val mean15=69.14 mean7=81.72  lr=9.51e-04  54s
+epoch 15/80  loss=0.1181  val mean15=69.38 mean7=80.62  lr=9.42e-04  54s
+epoch 16/80  loss=0.1090  val mean15=71.95 mean7=82.96  lr=9.32e-04  54s
+  ** new best mean15=71.95
+epoch 17/80  loss=0.0959  val mean15=71.39 mean7=82.18  lr=9.21e-04  54s
+epoch 18/80  loss=0.0867  val mean15=71.14 mean7=82.53  lr=9.10e-04  54s
+epoch 19/80  loss=0.0848  val mean15=70.54 mean7=82.05  lr=8.98e-04  54s
+epoch 20/80  loss=0.0826  val mean15=70.54 mean7=82.50  lr=8.86e-04  54s
+epoch 21/80  loss=0.0803  val mean15=69.86 mean7=82.02  lr=8.72e-04  54s
+epoch 22/80  loss=0.0809  val mean15=70.01 mean7=81.75  lr=8.59e-04  54s
+epoch 23/80  loss=0.0769  val mean15=70.59 mean7=81.99  lr=8.44e-04  54s
+epoch 24/80  loss=0.0766  val mean15=69.70 mean7=82.15  lr=8.29e-04  54s
+epoch 25/80  loss=0.0746  val mean15=69.64 mean7=82.37  lr=8.14e-04  54s
+epoch 26/80  loss=0.0721  val mean15=71.01 mean7=82.76  lr=7.98e-04  54s
+epoch 27/80  loss=0.0714  val mean15=70.21 mean7=81.75  lr=7.81e-04  54s
+epoch 28/80  loss=0.0697  val mean15=70.52 mean7=82.62  lr=7.64e-04  54s
+epoch 29/80  loss=0.0684  val mean15=68.45 mean7=81.43  lr=7.47e-04  54s
+epoch 30/80  loss=0.0663  val mean15=70.19 mean7=81.72  lr=7.29e-04  53s
+epoch 31/80  loss=0.0592  val mean15=69.52 mean7=81.36  lr=7.11e-04  54s
+epoch 32/80  loss=0.0521  val mean15=69.49 mean7=81.55  lr=6.92e-04  54s
+epoch 33/80  loss=0.0512  val mean15=69.46 mean7=81.14  lr=6.73e-04  54s
+epoch 34/80  loss=0.0499  val mean15=70.12 mean7=81.79  lr=6.54e-04  54s
+epoch 35/80  loss=0.0492  val mean15=69.39 mean7=81.13  lr=6.35e-04  54s
+epoch 36/80  loss=0.0479  val mean15=69.16 mean7=81.23  lr=6.15e-04  54s
+epoch 37/80  loss=0.0467  val mean15=69.70 mean7=81.95  lr=5.95e-04  54s
+epoch 38/80  loss=0.0449  val mean15=69.47 mean7=81.30  lr=5.76e-04  54s
+epoch 39/80  loss=0.0449  val mean15=69.79 mean7=81.40  lr=5.55e-04  54s
+epoch 40/80  loss=0.0448  val mean15=69.53 mean7=81.46  lr=5.35e-04  53s
+epoch 41/80  loss=0.0430  val mean15=69.23 mean7=81.24  lr=5.15e-04  53s
+epoch 42/80  loss=0.0427  val mean15=68.61 mean7=80.96  lr=4.95e-04  54s
+epoch 43/80  loss=0.0412  val mean15=69.06 mean7=80.66  lr=4.75e-04  54s
+epoch 44/80  loss=0.0404  val mean15=69.46 mean7=80.91  lr=4.55e-04  54s
+epoch 45/80  loss=0.0396  val mean15=69.20 mean7=81.35  lr=4.35e-04  54s
+epoch 46/80  loss=0.0357  val mean15=69.34 mean7=81.20  lr=4.15e-04  54s
+epoch 47/80  loss=0.0334  val mean15=69.63 mean7=81.29  lr=3.95e-04  54s
+epoch 48/80  loss=0.0392  val mean15=69.77 mean7=80.79  lr=3.75e-04  54s
+epoch 49/80  loss=0.0444  val mean15=69.54 mean7=81.44  lr=3.56e-04  54s
+epoch 50/80  loss=0.0416  val mean15=69.55 mean7=80.97  lr=3.37e-04  54s
+epoch 51/80  loss=0.0403  val mean15=69.74 mean7=81.25  lr=3.18e-04  53s
+epoch 52/80  loss=0.0385  val mean15=69.75 mean7=81.29  lr=2.99e-04  54s
+epoch 53/80  loss=0.0375  val mean15=69.73 mean7=81.54  lr=2.81e-04  53s
+epoch 54/80  loss=0.0359  val mean15=69.46 mean7=80.83  lr=2.63e-04  54s
+epoch 55/80  loss=0.0339  val mean15=69.72 mean7=81.36  lr=2.46e-04  54s
+epoch 56/80  loss=0.0300  val mean15=69.31 mean7=81.16  lr=2.29e-04  54s
+epoch 57/80  loss=0.0292  val mean15=69.34 mean7=81.18  lr=2.12e-04  53s
+epoch 58/80  loss=0.0286  val mean15=69.13 mean7=81.00  lr=1.96e-04  53s
+epoch 59/80  loss=0.0278  val mean15=69.21 mean7=81.10  lr=1.81e-04  54s
+epoch 60/80  loss=0.0271  val mean15=69.13 mean7=81.04  lr=1.66e-04  54s
+epoch 61/80  loss=0.0263  val mean15=69.26 mean7=81.08  lr=1.51e-04  54s
+epoch 62/80  loss=0.0259  val mean15=68.62 mean7=80.82  lr=1.38e-04  53s
+epoch 63/80  loss=0.0247  val mean15=68.43 mean7=80.76  lr=1.24e-04  53s
+epoch 64/80  loss=0.0241  val mean15=68.49 mean7=80.64  lr=1.12e-04  54s
+epoch 65/80  loss=0.0238  val mean15=68.55 mean7=80.65  lr=9.99e-05  54s
+epoch 66/80  loss=0.0235  val mean15=68.48 mean7=80.59  lr=8.86e-05  54s
+epoch 67/80  loss=0.0233  val mean15=68.47 mean7=80.54  lr=7.80e-05  53s
+epoch 68/80  loss=0.0231  val mean15=68.44 mean7=80.55  lr=6.82e-05  54s
+epoch 69/80  loss=0.0230  val mean15=68.44 mean7=80.52  lr=5.91e-05  54s
+epoch 70/80  loss=0.0227  val mean15=68.41 mean7=80.50  lr=5.07e-05  54s
+epoch 71/80  loss=0.0226  val mean15=68.38 mean7=80.45  lr=4.30e-05  54s
+epoch 72/80  loss=0.0224  val mean15=68.39 mean7=80.45  lr=3.62e-05  54s
+epoch 73/80  loss=0.0223  val mean15=68.38 mean7=80.42  lr=3.01e-05  54s
+epoch 74/80  loss=0.0222  val mean15=68.39 mean7=80.41  lr=2.48e-05  54s
+epoch 75/80  loss=0.0221  val mean15=68.36 mean7=80.39  lr=2.03e-05  54s
+epoch 76/80  loss=0.0220  val mean15=68.39 mean7=80.42  lr=1.66e-05  54s
+epoch 77/80  loss=0.0219  val mean15=68.37 mean7=80.39  lr=1.37e-05  54s
+epoch 78/80  loss=0.0219  val mean15=68.36 mean7=80.39  lr=1.17e-05  53s
+epoch 79/80  loss=0.0218  val mean15=68.36 mean7=80.39  lr=1.04e-05  54s
+epoch 80/80  loss=0.0218  val mean15=68.35 mean7=80.39  lr=1.00e-05  53s
+[A1] done. best val mean15=71.95, train time=1.20 h
+=== TRAIN A1 rc=0 end Wed Dec  2 15:01:45     2026 ===
+=== TRAIN A2 start Wed Dec  2 15:01:45     2026 ===
+[A2] mode=convlstm k=3 device=cuda amp=True
+train samples=2296  val cases=12
+params=3.91M
+C:\Users\86189\WorkBuddy\2026-12-02-09-04-14\scl_unet\pbl2_scl_unet_2d\src\train_scl.py:181: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  ep_loss += float(loss) * len(x)
+epoch 1/80  loss=1.8488  val mean15=23.62 mean7=47.81  lr=3.33e-04  56s
+  ** new best mean15=23.62
+epoch 2/80  loss=0.8811  val mean15=48.01 mean7=67.09  lr=6.67e-04  55s
+  ** new best mean15=48.01
+epoch 3/80  loss=0.6510  val mean15=49.49 mean7=63.84  lr=1.00e-03  56s
+  ** new best mean15=49.49
+epoch 4/80  loss=0.5652  val mean15=53.69 mean7=70.04  lr=1.00e-03  56s
+  ** new best mean15=53.69
+epoch 5/80  loss=0.4902  val mean15=58.53 mean7=74.48  lr=9.98e-04  56s
+  ** new best mean15=58.53
+epoch 6/80  loss=0.4385  val mean15=60.03 mean7=74.67  lr=9.96e-04  55s
+  ** new best mean15=60.03
+epoch 7/80  loss=0.3842  val mean15=60.44 mean7=76.07  lr=9.93e-04  55s
+  ** new best mean15=60.44
+epoch 8/80  loss=0.3612  val mean15=58.57 mean7=75.98  lr=9.90e-04  55s
+epoch 9/80  loss=0.3370  val mean15=65.61 mean7=79.41  lr=9.85e-04  55s
+  ** new best mean15=65.61
+epoch 10/80  loss=0.3062  val mean15=62.37 mean7=77.98  lr=9.80e-04  55s
+epoch 11/80  loss=0.2979  val mean15=63.65 mean7=75.99  lr=9.74e-04  55s
+epoch 12/80  loss=0.2879  val mean15=66.61 mean7=78.50  lr=9.67e-04  55s
+  ** new best mean15=66.61
+epoch 13/80  loss=0.2532  val mean15=67.39 mean7=80.23  lr=9.59e-04  55s
+  ** new best mean15=67.39
+epoch 14/80  loss=0.2308  val mean15=68.07 mean7=80.89  lr=9.51e-04  55s
+  ** new best mean15=68.07
+epoch 15/80  loss=0.2208  val mean15=68.61 mean7=81.31  lr=9.42e-04  55s
+  ** new best mean15=68.61
+epoch 16/80  loss=0.2052  val mean15=69.70 mean7=80.75  lr=9.32e-04  55s
+  ** new best mean15=69.70
+epoch 17/80  loss=0.1951  val mean15=71.59 mean7=81.79  lr=9.21e-04  55s
+  ** new best mean15=71.59
+epoch 18/80  loss=0.2038  val mean15=70.67 mean7=81.13  lr=9.10e-04  55s
+epoch 19/80  loss=0.1792  val mean15=71.32 mean7=81.93  lr=8.98e-04  56s
+epoch 20/80  loss=0.1703  val mean15=70.93 mean7=81.62  lr=8.86e-04  55s
+epoch 21/80  loss=0.1656  val mean15=72.62 mean7=82.68  lr=8.72e-04  55s
+  ** new best mean15=72.62
+epoch 22/80  loss=0.1593  val mean15=71.62 mean7=81.84  lr=8.59e-04  55s
+epoch 23/80  loss=0.1461  val mean15=72.77 mean7=82.57  lr=8.44e-04  56s
+  ** new best mean15=72.77
+epoch 24/80  loss=0.1391  val mean15=72.29 mean7=82.51  lr=8.29e-04  56s
+epoch 25/80  loss=0.1363  val mean15=72.61 mean7=83.36  lr=8.14e-04  56s
+epoch 26/80  loss=0.1297  val mean15=73.11 mean7=83.03  lr=7.98e-04  55s
+  ** new best mean15=73.11
+epoch 27/80  loss=0.1212  val mean15=72.28 mean7=82.83  lr=7.81e-04  55s
+epoch 28/80  loss=0.1224  val mean15=73.24 mean7=83.38  lr=7.64e-04  55s
+  ** new best mean15=73.24
+epoch 29/80  loss=0.1170  val mean15=71.31 mean7=83.09  lr=7.47e-04  56s
+epoch 30/80  loss=0.1110  val mean15=72.77 mean7=83.41  lr=7.29e-04  55s
+epoch 31/80  loss=0.1062  val mean15=72.27 mean7=83.65  lr=7.11e-04  55s
+epoch 32/80  loss=0.1026  val mean15=73.68 mean7=84.08  lr=6.92e-04  55s
+  ** new best mean15=73.68
+epoch 33/80  loss=0.0983  val mean15=73.44 mean7=84.31  lr=6.73e-04  55s
+epoch 34/80  loss=0.0973  val mean15=74.51 mean7=83.99  lr=6.54e-04  55s
+  ** new best mean15=74.51
+epoch 35/80  loss=0.0928  val mean15=73.85 mean7=84.48  lr=6.35e-04  55s
+epoch 36/80  loss=0.0921  val mean15=73.31 mean7=83.85  lr=6.15e-04  55s
+epoch 37/80  loss=0.0893  val mean15=74.14 mean7=84.59  lr=5.95e-04  55s
+epoch 38/80  loss=0.0856  val mean15=73.33 mean7=83.26  lr=5.76e-04  55s
+epoch 39/80  loss=0.0871  val mean15=72.97 mean7=83.56  lr=5.55e-04  55s
+epoch 40/80  loss=0.0853  val mean15=73.67 mean7=84.51  lr=5.35e-04  55s
+epoch 41/80  loss=0.0781  val mean15=74.40 mean7=84.32  lr=5.15e-04  55s
+epoch 42/80  loss=0.0739  val mean15=73.28 mean7=84.56  lr=4.95e-04  55s
+epoch 43/80  loss=0.0717  val mean15=73.14 mean7=83.92  lr=4.75e-04  55s
+epoch 44/80  loss=0.0705  val mean15=73.94 mean7=84.25  lr=4.55e-04  55s
+epoch 45/80  loss=0.0683  val mean15=74.06 mean7=84.27  lr=4.35e-04  55s
+epoch 46/80  loss=0.0677  val mean15=74.14 mean7=84.49  lr=4.15e-04  55s
+epoch 47/80  loss=0.0634  val mean15=74.43 mean7=84.84  lr=3.95e-04  55s
+epoch 48/80  loss=0.0628  val mean15=74.38 mean7=84.52  lr=3.75e-04  55s
+epoch 49/80  loss=0.0603  val mean15=74.57 mean7=84.35  lr=3.56e-04  55s
+  ** new best mean15=74.57
+epoch 50/80  loss=0.0592  val mean15=74.10 mean7=84.40  lr=3.37e-04  55s
+epoch 51/80  loss=0.0600  val mean15=74.81 mean7=84.58  lr=3.18e-04  55s
+  ** new best mean15=74.81
+epoch 52/80  loss=0.0577  val mean15=73.73 mean7=84.11  lr=2.99e-04  56s
+epoch 53/80  loss=0.0556  val mean15=74.18 mean7=84.59  lr=2.81e-04  55s
+epoch 54/80  loss=0.0539  val mean15=73.87 mean7=84.51  lr=2.63e-04  55s
+epoch 55/80  loss=0.0524  val mean15=74.24 mean7=84.58  lr=2.46e-04  55s
+epoch 56/80  loss=0.0509  val mean15=74.20 mean7=84.76  lr=2.29e-04  55s
+epoch 57/80  loss=0.0501  val mean15=73.99 mean7=84.41  lr=2.12e-04  55s
+epoch 58/80  loss=0.0484  val mean15=74.06 mean7=84.56  lr=1.96e-04  55s
+epoch 59/80  loss=0.0469  val mean15=74.23 mean7=84.76  lr=1.81e-04  55s
+epoch 60/80  loss=0.0450  val mean15=74.12 mean7=84.46  lr=1.66e-04  55s
+epoch 61/80  loss=0.0443  val mean15=73.86 mean7=84.23  lr=1.51e-04  55s
+epoch 62/80  loss=0.0432  val mean15=73.92 mean7=84.47  lr=1.38e-04  55s
+epoch 63/80  loss=0.0417  val mean15=73.70 mean7=84.31  lr=1.24e-04  55s
+epoch 64/80  loss=0.0406  val mean15=73.88 mean7=84.12  lr=1.12e-04  55s
+epoch 65/80  loss=0.0398  val mean15=73.80 mean7=84.26  lr=9.99e-05  55s
+epoch 66/80  loss=0.0390  val mean15=73.51 mean7=84.26  lr=8.86e-05  55s
+epoch 67/80  loss=0.0384  val mean15=73.62 mean7=84.15  lr=7.80e-05  55s
+epoch 68/80  loss=0.0372  val mean15=73.67 mean7=84.23  lr=6.82e-05  56s
+epoch 69/80  loss=0.0361  val mean15=73.28 mean7=84.07  lr=5.91e-05  55s
+epoch 70/80  loss=0.0353  val mean15=73.32 mean7=84.01  lr=5.07e-05  55s
+epoch 71/80  loss=0.0347  val mean15=73.29 mean7=84.01  lr=4.30e-05  55s
+epoch 72/80  loss=0.0342  val mean15=73.31 mean7=83.91  lr=3.62e-05  55s
+epoch 73/80  loss=0.0336  val mean15=73.24 mean7=83.93  lr=3.01e-05  55s
+epoch 74/80  loss=0.0334  val mean15=73.17 mean7=83.89  lr=2.48e-05  55s
+epoch 75/80  loss=0.0328  val mean15=73.25 mean7=83.92  lr=2.03e-05  55s
+epoch 76/80  loss=0.0323  val mean15=73.28 mean7=83.94  lr=1.66e-05  55s
+epoch 77/80  loss=0.0319  val mean15=73.26 mean7=83.95  lr=1.37e-05  55s
+epoch 78/80  loss=0.0316  val mean15=73.29 mean7=83.94  lr=1.17e-05  55s
+epoch 79/80  loss=0.0314  val mean15=73.28 mean7=83.92  lr=1.04e-05  55s
+epoch 80/80  loss=0.0313  val mean15=73.28 mean7=83.93  lr=1.00e-05  55s
+[A2] done. best val mean15=74.81, train time=1.23 h
+=== TRAIN A2 rc=0 end Wed Dec  2 16:15:32     2026 ===
+=== TRAIN A3k5 start Wed Dec  2 16:15:32     2026 ===
+[A3k5] mode=convlstm k=5 device=cuda amp=True
+train samples=2296  val cases=12
+params=3.91M
+C:\Users\86189\WorkBuddy\2026-12-02-09-04-14\scl_unet\pbl2_scl_unet_2d\src\train_scl.py:181: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  ep_loss += float(loss) * len(x)
+epoch 1/80  loss=1.8520  val mean15=23.71 mean7=48.58  lr=3.33e-04  71s
+  ** new best mean15=23.71
+epoch 2/80  loss=0.8418  val mean15=45.00 mean7=67.57  lr=6.67e-04  71s
+  ** new best mean15=45.00
+epoch 3/80  loss=0.6384  val mean15=52.10 mean7=71.20  lr=1.00e-03  71s
+  ** new best mean15=52.10
+epoch 4/80  loss=0.5605  val mean15=57.97 mean7=73.11  lr=1.00e-03  71s
+  ** new best mean15=57.97
+epoch 5/80  loss=0.4733  val mean15=62.01 mean7=76.39  lr=9.98e-04  71s
+  ** new best mean15=62.01
+epoch 6/80  loss=0.4276  val mean15=61.95 mean7=76.20  lr=9.96e-04  71s
+epoch 7/80  loss=0.3855  val mean15=64.76 mean7=78.68  lr=9.93e-04  71s
+  ** new best mean15=64.76
+epoch 8/80  loss=0.3501  val mean15=66.62 mean7=80.07  lr=9.90e-04  71s
+  ** new best mean15=66.62
+epoch 9/80  loss=0.3326  val mean15=66.09 mean7=79.40  lr=9.85e-04  71s
+epoch 10/80  loss=0.3126  val mean15=67.35 mean7=81.50  lr=9.80e-04  71s
+  ** new best mean15=67.35
+epoch 11/80  loss=0.2804  val mean15=67.59 mean7=76.69  lr=9.74e-04  71s
+  ** new best mean15=67.59
+epoch 12/80  loss=0.2631  val mean15=66.81 mean7=77.80  lr=9.67e-04  70s
+epoch 13/80  loss=0.2319  val mean15=69.76 mean7=81.83  lr=9.59e-04  70s
+  ** new best mean15=69.76
+epoch 14/80  loss=0.2424  val mean15=69.22 mean7=80.47  lr=9.51e-04  71s
+epoch 15/80  loss=0.2187  val mean15=67.29 mean7=80.83  lr=9.42e-04  71s
+epoch 16/80  loss=0.2007  val mean15=68.29 mean7=80.29  lr=9.32e-04  71s
+epoch 17/80  loss=0.1902  val mean15=70.88 mean7=81.62  lr=9.21e-04  70s
+  ** new best mean15=70.88
+epoch 18/80  loss=0.1801  val mean15=68.95 mean7=79.88  lr=9.10e-04  71s
+epoch 19/80  loss=0.1715  val mean15=69.79 mean7=81.78  lr=8.98e-04  71s
+epoch 20/80  loss=0.1666  val mean15=69.22 mean7=80.92  lr=8.86e-04  71s
+epoch 21/80  loss=0.1580  val mean15=68.98 mean7=82.09  lr=8.72e-04  71s
+epoch 22/80  loss=0.1496  val mean15=70.47 mean7=82.61  lr=8.59e-04  70s
+epoch 23/80  loss=0.1537  val mean15=67.50 mean7=81.58  lr=8.44e-04  70s
+epoch 24/80  loss=0.1479  val mean15=70.42 mean7=81.72  lr=8.29e-04  70s
+epoch 25/80  loss=0.1353  val mean15=70.50 mean7=81.62  lr=8.14e-04  70s
+epoch 26/80  loss=0.1307  val mean15=69.86 mean7=83.82  lr=7.98e-04  71s
+epoch 27/80  loss=0.1231  val mean15=69.47 mean7=83.60  lr=7.81e-04  71s
+epoch 28/80  loss=0.1231  val mean15=69.86 mean7=82.02  lr=7.64e-04  71s
+epoch 29/80  loss=0.1192  val mean15=69.77 mean7=81.66  lr=7.47e-04  71s
+epoch 30/80  loss=0.1205  val mean15=71.91 mean7=82.73  lr=7.29e-04  71s
+  ** new best mean15=71.91
+epoch 31/80  loss=0.1189  val mean15=71.30 mean7=82.89  lr=7.11e-04  71s
+epoch 32/80  loss=0.1103  val mean15=71.48 mean7=84.14  lr=6.92e-04  71s
+epoch 33/80  loss=0.0999  val mean15=73.51 mean7=84.81  lr=6.73e-04  70s
+  ** new best mean15=73.51
+epoch 34/80  loss=0.0941  val mean15=71.37 mean7=85.05  lr=6.54e-04  70s
+epoch 35/80  loss=0.0931  val mean15=73.42 mean7=84.34  lr=6.35e-04  70s
+epoch 36/80  loss=0.0926  val mean15=70.43 mean7=83.92  lr=6.15e-04  70s
+epoch 37/80  loss=0.0901  val mean15=72.77 mean7=84.16  lr=5.95e-04  70s
+epoch 38/80  loss=0.0837  val mean15=72.31 mean7=84.54  lr=5.76e-04  71s
+epoch 39/80  loss=0.0833  val mean15=73.05 mean7=85.05  lr=5.55e-04  70s
+epoch 40/80  loss=0.0809  val mean15=72.42 mean7=85.03  lr=5.35e-04  71s
+epoch 41/80  loss=0.0797  val mean15=71.74 mean7=84.85  lr=5.15e-04  70s
+epoch 42/80  loss=0.0784  val mean15=71.25 mean7=84.33  lr=4.95e-04  71s
+epoch 43/80  loss=0.0743  val mean15=72.64 mean7=84.91  lr=4.75e-04  70s
+epoch 44/80  loss=0.0703  val mean15=72.18 mean7=84.81  lr=4.55e-04  70s
+epoch 45/80  loss=0.0691  val mean15=71.87 mean7=84.62  lr=4.35e-04  70s
+epoch 46/80  loss=0.0682  val mean15=72.25 mean7=84.45  lr=4.15e-04  70s
+epoch 47/80  loss=0.0673  val mean15=72.44 mean7=85.28  lr=3.95e-04  70s
+epoch 48/80  loss=0.0653  val mean15=72.26 mean7=84.64  lr=3.75e-04  71s
+epoch 49/80  loss=0.0622  val mean15=72.22 mean7=84.52  lr=3.56e-04  70s
+epoch 50/80  loss=0.0628  val mean15=72.59 mean7=84.45  lr=3.37e-04  71s
+epoch 51/80  loss=0.0603  val mean15=71.76 mean7=84.11  lr=3.18e-04  70s
+epoch 52/80  loss=0.0585  val mean15=71.60 mean7=84.39  lr=2.99e-04  70s
+epoch 53/80  loss=0.0566  val mean15=72.32 mean7=84.31  lr=2.81e-04  70s
+epoch 54/80  loss=0.0543  val mean15=71.65 mean7=84.60  lr=2.63e-04  70s
+epoch 55/80  loss=0.0529  val mean15=71.68 mean7=84.66  lr=2.46e-04  70s
+epoch 56/80  loss=0.0519  val mean15=71.81 mean7=84.46  lr=2.29e-04  71s
+epoch 57/80  loss=0.0510  val mean15=71.44 mean7=84.46  lr=2.12e-04  70s
+epoch 58/80  loss=0.0496  val mean15=71.60 mean7=84.26  lr=1.96e-04  71s
+epoch 59/80  loss=0.0484  val mean15=71.95 mean7=84.29  lr=1.81e-04  71s
+epoch 60/80  loss=0.0476  val mean15=71.83 mean7=84.42  lr=1.66e-04  70s
+epoch 61/80  loss=0.0457  val mean15=71.82 mean7=83.99  lr=1.51e-04  70s
+epoch 62/80  loss=0.0444  val mean15=71.96 mean7=84.32  lr=1.38e-04  70s
+epoch 63/80  loss=0.0432  val mean15=71.95 mean7=84.12  lr=1.24e-04  70s
+epoch 64/80  loss=0.0420  val mean15=71.67 mean7=84.01  lr=1.12e-04  71s
+epoch 65/80  loss=0.0409  val mean15=71.49 mean7=83.92  lr=9.99e-05  71s
+epoch 66/80  loss=0.0404  val mean15=71.63 mean7=84.05  lr=8.86e-05  71s
+epoch 67/80  loss=0.0392  val mean15=71.71 mean7=83.97  lr=7.80e-05  71s
+epoch 68/80  loss=0.0386  val mean15=71.64 mean7=84.02  lr=6.82e-05  70s
+epoch 69/80  loss=0.0377  val mean15=71.54 mean7=84.02  lr=5.91e-05  70s
+epoch 70/80  loss=0.0369  val mean15=71.51 mean7=83.95  lr=5.07e-05  70s
+epoch 71/80  loss=0.0364  val mean15=71.60 mean7=84.09  lr=4.30e-05  70s
+epoch 72/80  loss=0.0359  val mean15=71.34 mean7=84.00  lr=3.62e-05  71s
+epoch 73/80  loss=0.0353  val mean15=71.50 mean7=84.08  lr=3.01e-05  70s
+epoch 74/80  loss=0.0347  val mean15=71.11 mean7=84.11  lr=2.48e-05  71s
+epoch 75/80  loss=0.0343  val mean15=71.44 mean7=84.15  lr=2.03e-05  71s
+epoch 76/80  loss=0.0339  val mean15=71.31 mean7=84.07  lr=1.66e-05  71s
+epoch 77/80  loss=0.0336  val mean15=71.21 mean7=84.03  lr=1.37e-05  70s
+epoch 78/80  loss=0.0333  val mean15=71.18 mean7=84.04  lr=1.17e-05  70s
+epoch 79/80  loss=0.0331  val mean15=71.12 mean7=84.03  lr=1.04e-05  71s
+epoch 80/80  loss=0.0329  val mean15=71.12 mean7=84.02  lr=1.00e-05  71s
+[A3k5] done. best val mean15=73.51, train time=1.57 h
+=== TRAIN A3k5 rc=0 end Wed Dec  2 17:49:48     2026 ===
+=== EVAL A0b start Wed Dec  2 17:49:49     2026 ===
+[A0b] mode=single k=1 params=2.11M  split=test
+  [1/12] amos_0040.nii.gz slices=65
+  [2/12] amos_0041.nii.gz slices=58
+  [3/12] amos_0051.nii.gz slices=51
+  [4/12] amos_0112.nii.gz slices=68
+  [5/12] amos_0203.nii.gz slices=153
+  [6/12] amos_0233.nii.gz slices=232
+  [7/12] amos_0257.nii.gz slices=77
+  [8/12] amos_0290.nii.gz slices=142
+  [9/12] amos_0293.nii.gz slices=171
+  [10/12] amos_0328.nii.gz slices=99
+  [11/12] amos_0363.nii.gz slices=44
+  [12/12] amos_0373.nii.gz slices=68
+{"脾脏": 90.13, "右肾": 80.41, "左肾": 90.64, "胆囊": 59.79, "食管": 68.17, "肝脏": 90.11, "胃": 67.35, "主动脉": 88.92, "下腔静脉": 73.44, "胰腺": 54.29, "右肾上腺": 45.87, "左肾上腺": 52.05, "十二指肠": 45.2, "膀胱": 77.23, "前列腺/子宫": 54.65}
+mean7=80.26  mean15=69.22  -> C:\Users\86189\WorkBuddy\2026-12-02-09-04-14\scl_unet\pbl2_scl_unet_2d\src\..\outputs\A0b\results_test.json
+=== EVAL A0b rc=0 end Wed Dec  2 17:50:02     2026 ===
+=== EVAL A1 start Wed Dec  2 17:50:02     2026 ===
+Traceback (most recent call last):
+  File "C:\Users\86189\WorkBuddy\2026-12-02-09-04-14\scl_unet\pbl2_scl_unet_2d\src\eval_scl.py", line 93, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\86189\WorkBuddy\2026-12-02-09-04-14\scl_unet\pbl2_scl_unet_2d\src\eval_scl.py", line 49, in main
+    model.load_state_dict(sd)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^
+  File "C:\Users\86189\.workbuddy\binaries\python\envs\gpu\Lib\site-packages\torch\nn\modules\module.py", line 2643, in load_state_dict
+    raise RuntimeError(
+    ...<3 lines>...
+    )
+RuntimeError: Error(s) in loading state_dict for SCLUNet:
+	Unexpected key(s) in state_dict: "fuse.weight", "fuse.bias". 
+=== EVAL A1 rc=1 end Wed Dec  2 17:50:05     2026 ===
+=== EVAL A2 start Wed Dec  2 17:50:06     2026 ===
+[A2] mode=convlstm k=3 params=3.91M  split=test
+  [1/12] amos_0040.nii.gz slices=65
+  [2/12] amos_0041.nii.gz slices=58
+  [3/12] amos_0051.nii.gz slices=51
+  [4/12] amos_0112.nii.gz slices=68
+  [5/12] amos_0203.nii.gz slices=153
+  [6/12] amos_0233.nii.gz slices=232
+  [7/12] amos_0257.nii.gz slices=77
+  [8/12] amos_0290.nii.gz slices=142
+  [9/12] amos_0293.nii.gz slices=171
+  [10/12] amos_0328.nii.gz slices=99
+  [11/12] amos_0363.nii.gz slices=44
+  [12/12] amos_0373.nii.gz slices=68
+{"脾脏": 89.49, "右肾": 82.37, "左肾": 91.6, "胆囊": 65.58, "食管": 63.0, "肝脏": 91.13, "胃": 73.43, "主动脉": 88.72, "下腔静脉": 73.82, "胰腺": 59.24, "右肾上腺": 54.87, "左肾上腺": 55.89, "十二指肠": 49.52, "膀胱": 85.74, "前列腺/子宫": 71.9}
+mean7=82.28  mean15=73.09  -> C:\Users\86189\WorkBuddy\2026-12-02-09-04-14\scl_unet\pbl2_scl_unet_2d\src\..\outputs\A2\results_test.json
+=== EVAL A2 rc=0 end Wed Dec  2 17:50:22     2026 ===
+=== EVAL A3k5 start Wed Dec  2 17:50:23     2026 ===
+[A3k5] mode=convlstm k=5 params=3.91M  split=test
+  [1/12] amos_0040.nii.gz slices=65
+  [2/12] amos_0041.nii.gz slices=58
+  [3/12] amos_0051.nii.gz slices=51
+  [4/12] amos_0112.nii.gz slices=68
+  [5/12] amos_0203.nii.gz slices=153
+  [6/12] amos_0233.nii.gz slices=232
+  [7/12] amos_0257.nii.gz slices=77
+  [8/12] amos_0290.nii.gz slices=142
+  [9/12] amos_0293.nii.gz slices=171
+  [10/12] amos_0328.nii.gz slices=99
+  [11/12] amos_0363.nii.gz slices=44
+  [12/12] amos_0373.nii.gz slices=68
+{"脾脏": 91.11, "右肾": 82.44, "左肾": 91.79, "胆囊": 60.73, "食管": 68.46, "肝脏": 90.81, "胃": 73.6, "主动脉": 90.45, "下腔静脉": 74.56, "胰腺": 56.7, "右肾上腺": 62.54, "左肾上腺": 63.82, "十二指肠": 52.65, "膀胱": 79.5, "前列腺/子宫": 61.64}
+mean7=82.41  mean15=73.39  -> C:\Users\86189\WorkBuddy\2026-12-02-09-04-14\scl_unet\pbl2_scl_unet_2d\src\..\outputs\A3k5\results_test.json
+=== EVAL A3k5 rc=0 end Wed Dec  2 17:50:43     2026 ===
+=== ZIP ===
+zip written: C:/Users/86189/Desktop/PBL2_SCL-UNet_2D_GPU_20261202.zip
+ALL_DONE Wed Dec  2 17:50:51     2026
