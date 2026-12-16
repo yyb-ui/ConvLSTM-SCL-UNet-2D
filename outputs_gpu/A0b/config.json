@@ -1,0 +1,15 @@
+{
+ "exp": "A0b",
+ "mode": "single",
+ "k": 1,
+ "epochs": 80,
+ "batch": 8,
+ "lr": 0.001,
+ "weight_decay": 0.0001,
+ "warmup": 3,
+ "hidden": 128,
+ "seed": 42,
+ "n_params": 2105584,
+ "n_train": 2296,
+ "device": "cuda"
+}
